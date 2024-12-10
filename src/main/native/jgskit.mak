@@ -153,6 +153,9 @@ headers :
 		${TOPDIR}/src/main/java/com/ibm/crypto/plus/provider/ock/FastJNIBuffer.java \
 		${TOPDIR}/src/main/java/com/ibm/crypto/plus/provider/ock/NativeInterface.java
 
+        for file in ${TOPDIR}/src/main/native/*.h; do \
+            chtag -t -c ISO8859-1 "$$file"; \
+        done
 endif # ! EXTERNAL_HEADERS
 
 clean :
